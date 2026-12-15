@@ -14,16 +14,6 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement_AUEEBt": {
-          "type": "announcement",
-          "settings": {
-            "text": "12.12 SALE EXTENDED: FLAT 30% OFF ON ALL STOCK · ENDS 20 DEC",
-            "link": "",
-            "highlight": true,
-            "highlight_color_scheme": "scheme-1",
-            "highlight_animate": true
-          }
-        },
         "announcement_Q8qDF7": {
           "type": "announcement",
           "settings": {
@@ -34,10 +24,10 @@
             "highlight_animate": true
           }
         },
-        "announcement_W9QU6K": {
+        "announcement_tfPk7t": {
           "type": "announcement",
           "settings": {
-            "text": "VOLUME-002 LIVE NOW",
+            "text": "VOLUME-001 LIVE NOW",
             "link": "",
             "highlight": true,
             "highlight_color_scheme": "scheme-1",
@@ -47,19 +37,29 @@
         "announcement_FtHCNH": {
           "type": "announcement",
           "settings": {
-            "text": "Delivery Across All of Pakistan",
+            "text": "FREE Delivery Across All of Pakistan! Limited Time Only",
             "link": "",
             "highlight": false,
+            "highlight_color_scheme": "scheme-1",
+            "highlight_animate": true
+          }
+        },
+        "announcement_W9QU6K": {
+          "type": "announcement",
+          "settings": {
+            "text": "VOLUME-002 IS ON THE WAY",
+            "link": "",
+            "highlight": true,
             "highlight_color_scheme": "scheme-1",
             "highlight_animate": true
           }
         }
       },
       "block_order": [
-        "announcement_AUEEBt",
         "announcement_Q8qDF7",
-        "announcement_W9QU6K",
-        "announcement_FtHCNH"
+        "announcement_tfPk7t",
+        "announcement_FtHCNH",
+        "announcement_W9QU6K"
       ],
       "settings": {
         "color_scheme": "scheme-2",

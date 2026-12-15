@@ -634,6 +634,7 @@
   endif
 -%}
 
+{%- unless request.page_type == 'index' -%}
 <script type="application/ld+json">
   {
     "@context": "http://schema.org/",
@@ -678,6 +679,7 @@
     ]
   }
 </script>
+{%- endunless -%}
 
 <script>
   document.addEventListener('DOMContentLoaded', function () {

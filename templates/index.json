@@ -16,8 +16,9 @@
           "type": "slide",
           "name": "BLESSED FRIDAY",
           "settings": {
-            "image_web": "shopify://shop_images/SOT-1212-1-Desktop.jpg",
-            "image_mobile": "shopify://shop_images/SOT-1212-1-Mobile.jpg",
+            "image_web": "shopify://shop_images/SOT-Christmas-Sale-1-Desktop.jpg",
+            "image_mobile": "shopify://shop_images/SOT-Christmas-Sale-1-Mobile.jpg",
+            "alt": "",
             "link": "shopify://collections/new-arrivals",
             "open_new_tab": false
           }
@@ -27,7 +28,8 @@
           "name": "BLESSED FRIDAY",
           "settings": {
             "image_web": "shopify://shop_images/SOT-1212-3-Desktop.jpg",
-            "image_mobile": "shopify://shop_images/SOT-1212-3-Mobile.jpg",
+            "image_mobile": "shopify://shop_images/SOT-Christmas-Sale-3-Mobile.jpg",
+            "alt": "",
             "link": "shopify://collections/new-arrivals",
             "open_new_tab": false
           }
@@ -36,8 +38,9 @@
           "type": "slide",
           "name": "BLESSED FRIDAY",
           "settings": {
-            "image_web": "shopify://shop_images/SOT-1212-4-Desktop.jpg",
-            "image_mobile": "shopify://shop_images/SOT-1212-4-Mobile.jpg",
+            "image_web": "shopify://shop_images/SOT-Christmas-Sale-4-Desktop.jpg",
+            "image_mobile": "shopify://shop_images/SOT-Christmas-Sale-4-Mobile.jpg",
+            "alt": "",
             "link": "shopify://collections/new-arrivals",
             "open_new_tab": false
           }
@@ -46,8 +49,9 @@
           "type": "slide",
           "name": "BLESSED FRIDAY",
           "settings": {
-            "image_web": "shopify://shop_images/SOT-1212-6-Desktop.jpg",
-            "image_mobile": "shopify://shop_images/SOT-1212-6-Mobile.jpg",
+            "image_web": "shopify://shop_images/SOT-Christmas-Sale-6-Desktop.jpg",
+            "image_mobile": "shopify://shop_images/SOT-Christmas-Sale-6-Mobile.jpg",
+            "alt": "",
             "link": "shopify://collections/new-arrivals",
             "open_new_tab": false
           }
@@ -56,8 +60,9 @@
           "type": "slide",
           "name": "BLESSED FRIDAY",
           "settings": {
-            "image_web": "shopify://shop_images/SOT-1212-2-Desktop.jpg",
-            "image_mobile": "shopify://shop_images/SOT-1212-2-Mobile.jpg",
+            "image_web": "shopify://shop_images/SOT-Christmas-Sale-2-Desktop.jpg",
+            "image_mobile": "shopify://shop_images/SOT-Christmas-Sale-2-Mobile.jpg",
+            "alt": "",
             "link": "shopify://collections/new-arrivals",
             "open_new_tab": false
           }
@@ -69,6 +74,7 @@
           "settings": {
             "image_web": "shopify://shop_images/SOT-Banner1-Desktop.png",
             "image_mobile": "shopify://shop_images/SOT-Banner1-Mobile.png",
+            "alt": "",
             "link": "shopify://collections/new-arrivals",
             "open_new_tab": false
           }
@@ -80,6 +86,7 @@
           "settings": {
             "image_web": "shopify://shop_images/SOT-Banner3-Desktop.png",
             "image_mobile": "shopify://shop_images/SOT-Banner3-Mobile.png",
+            "alt": "",
             "link": "shopify://collections/new-arrivals",
             "open_new_tab": false
           }
@@ -91,6 +98,7 @@
           "settings": {
             "image_web": "shopify://shop_images/SOT-Banner4-Desktop.png",
             "image_mobile": "shopify://shop_images/SOT-Banner4-Mobile.png",
+            "alt": "",
             "link": "shopify://collections/new-arrivals",
             "open_new_tab": false
           }
@@ -102,6 +110,7 @@
           "settings": {
             "image_web": "shopify://shop_images/SOT-Banner6-Desktop.png",
             "image_mobile": "shopify://shop_images/SOT-Banner6-Mobile.png",
+            "alt": "",
             "link": "shopify://collections/new-arrivals",
             "open_new_tab": false
           }
@@ -113,6 +122,7 @@
           "settings": {
             "image_web": "shopify://shop_images/SOT-Banner2-Desktop.png",
             "image_mobile": "shopify://shop_images/SOT-Banner2-Mobile.png",
+            "alt": "",
             "link": "shopify://collections/new-arrivals",
             "open_new_tab": false
           }
@@ -124,6 +134,7 @@
           "settings": {
             "image_web": "shopify://shop_images/web_top_51e885d0-4312-4382-a629-d839c7838083.png",
             "image_mobile": "shopify://shop_images/MOB_top_jpg.jpg",
+            "alt": "",
             "link": "shopify://collections/unisex-tops",
             "open_new_tab": false
           }
@@ -135,6 +146,7 @@
           "settings": {
             "image_web": "shopify://shop_images/Bottom_web_jpg.png",
             "image_mobile": "shopify://shop_images/Bottom_MOB_jpg.jpg",
+            "alt": "",
             "link": "shopify://collections/unisex-bottoms",
             "open_new_tab": false
           }
@@ -408,6 +420,7 @@
         "gap_desktop": 20,
         "columns_mobile": 2,
         "gap_mobile": 12,
+        "section_bg": "#ede6d8",
         "padding_top": 40,
         "padding_bottom": 40
       }

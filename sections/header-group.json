@@ -47,8 +47,18 @@
         "announcement_W9QU6K": {
           "type": "announcement",
           "settings": {
-            "text": "VOLUME-002 IS ON THE WAY",
+            "text": "VOLUME-002 LIVE NOW",
             "link": "",
+            "highlight": true,
+            "highlight_color_scheme": "scheme-1",
+            "highlight_animate": true
+          }
+        },
+        "announcement_SALE01": {
+          "type": "announcement",
+          "settings": {
+            "text": "CHRISTMAS SALE: FLAT 30% OFF ON ALL STOCK · ENDS 1 JAN",
+            "link": "/collections/sale",
             "highlight": true,
             "highlight_color_scheme": "scheme-1",
             "highlight_animate": true
@@ -56,6 +66,7 @@
         }
       },
       "block_order": [
+        "announcement_SALE01",
         "announcement_Q8qDF7",
         "announcement_tfPk7t",
         "announcement_FtHCNH",

@@ -76,6 +76,14 @@
         "description": {
           "type": "description",
           "settings": {}
+        },
+        "inventory_lowstock": {
+          "type": "inventory",
+          "settings": {
+            "text_style": "body",
+            "inventory_threshold": 3,
+            "show_inventory_quantity": true
+          }
         }
       },
       "block_order": [
@@ -84,6 +92,7 @@
         "custom_liquid_ffzf8f",
         "custom_liquid_7VVL9q",
         "variant_picker",
+        "inventory_lowstock",
         "quantity_selector",
         "size_fit_guide_whchAk",
         "vendor",
